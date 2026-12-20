@@ -1,0 +1,115 @@
+/* ---------------------------------------------------------------- */
+/* Legal and support pages (privacy, terms, delete-account, support) */
+/* Loaded after style.css, so the tokens and header/footer apply.    */
+/* ---------------------------------------------------------------- */
+.legal {
+  padding: 64px 0 96px;
+  background: var(--color-bg);
+}
+
+.legal .container {
+  max-width: 760px;
+}
+
+.legal-header {
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.legal-header h1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.legal-header .legal-meta {
+  margin-top: 12px;
+  color: var(--color-text-soft);
+  font-size: 0.92rem;
+}
+
+.legal-header .legal-lede {
+  margin-top: 16px;
+  color: var(--color-text-muted);
+  font-size: 1.08rem;
+}
+
+.legal h2 {
+  font-size: 1.5rem;
+  margin: 44px 0 14px;
+}
+
+.legal h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--color-text);
+  margin: 26px 0 8px;
+}
+
+.legal p,
+.legal li {
+  color: var(--color-text-muted);
+}
+
+.legal p + p {
+  margin-top: 12px;
+}
+
+.legal ul,
+.legal ol {
+  margin: 12px 0;
+  padding-left: 22px;
+}
+
+.legal ul {
+  list-style: disc;
+}
+
+.legal ol {
+  list-style: decimal;
+}
+
+.legal li + li {
+  margin-top: 6px;
+}
+
+.legal strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.legal a {
+  color: var(--color-green-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal a:hover {
+  color: var(--color-green-600);
+}
+
+.legal .callout {
+  margin: 24px 0;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border-strong);
+}
+
+.legal .callout p {
+  color: var(--color-text);
+}
+
+.legal-nav-back {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--color-green-700);
+}
+
+.legal-nav-back:hover {
+  color: var(--color-green-600);
+}
+
+.legal-nav-back {
+  white-space: nowrap;
+}
