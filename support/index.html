@@ -15,6 +15,37 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- Icon sprite: social glyphs, referenced via <use> below -->
+    <svg aria-hidden="true" style="display: none">
+      <symbol id="icon-facebook" viewBox="0 0 24 24">
+        <path
+          d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <line x1="17.5" y1="6.5" x2="17.5" y2="6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <rect x="2" y="9" width="4" height="12" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <circle cx="4" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+    </svg>
+
     <header class="site-header" id="site-header">
       <div class="container header-inner">
         <a href="/" class="logo" aria-label="Pairway Golf home">
@@ -85,12 +116,39 @@
             <img class="logo-lockup" src="/pairway-logo-light.svg" alt="Pairway Golf" />
           </a>
           <p>Golf is better together.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61596014562445" target="_blank" rel="noopener noreferrer" aria-label="Pairway Golf on Facebook"><svg aria-hidden="true"><use href="#icon-facebook" /></svg></a>
+            <a href="https://www.instagram.com/pairway_golf/" target="_blank" rel="noopener noreferrer" aria-label="Pairway Golf on Instagram"><svg aria-hidden="true"><use href="#icon-instagram" /></svg></a>
+            <a href="https://www.linkedin.com/company/pairway-golf" target="_blank" rel="noopener noreferrer" aria-label="Pairway Golf on LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin" /></svg></a>
+          </div>
         </div>
-        <nav class="footer-links" aria-label="Footer">
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="/support/">Support</a>
-          <a href="/delete-account/">Delete account</a>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Product</h2>
+            <ul class="footer-links">
+              <li><a href="/#how-it-works">How it works</a></li>
+              <li><a href="/#intelligent-matching">Intelligent matching</a></li>
+              <li><a href="/#safety">Safety</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul class="footer-links">
+              <li><a href="/#mission">Mission</a></li>
+              <li><a href="/#team">Team</a></li>
+              <li><a href="/#about">About Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Help &amp; legal</h2>
+            <ul class="footer-links">
+              <li><a href="/support/">Support</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="/delete-account/">Delete account</a></li>
+            </ul>
+          </div>
         </nav>
       </div>
       <div class="container footer-bottom">
