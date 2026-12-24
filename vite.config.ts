@@ -15,6 +15,7 @@ export default defineConfig({
         terms: page("terms/index.html"),
         deleteAccount: page("delete-account/index.html"),
         support: page("support/index.html"),
+        childSafety: page("child-safety/index.html"),
       },
     },
   },
